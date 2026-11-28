@@ -19,7 +19,6 @@ from utils import temp
 
 from .pypi_search import PYPI_DICT
 from .web_scraper import SCRAP_DICT, data_kuso
-from .ytdl_plugins import YT_DB
 
 chat = [-1001128045651, -1001255283935, -1001455886928]
 REQUEST_DB = {}
@@ -140,7 +139,6 @@ async def clear_reqdict():
     data_kuso.clear()
     REQUEST_DB.clear()
     PYPI_DICT.clear()
-    YT_DB.clear()
     admins_in_chat.clear()
     temp.MELCOW.clear()
     shutil.rmtree("downloads", ignore_errors=True)

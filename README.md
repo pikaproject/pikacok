@@ -56,7 +56,7 @@ If you want help me fixing some error in my bot, you can make pull request to th
 | ------------- | ------------- |
 | Basic Admin Feature |✔️|
 | AFK Feature |✔️|
-| Downloader FB, TikTok and YT-DLP Support  |✔️|
+| Downloader FB and TikTok  |✔️|
 | MultiLanguage Support (Unfinished) |⚠️|
 | NightMode  |✔️|
 | ChatBot based on OpenAI and Google Bard |✔️|
@@ -79,7 +79,6 @@ If you want help me fixing some error in my bot, you can make pull request to th
 * `LOG_CHANNEL` : A channel to log the activities of bot. Make sure bot is an admin in the channel.
 
 ### Optional Variables
-* `YT_COOKIES` : Get YT cookies using https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc?pli=1 and save cookies value on github gist. Copy raw url and fill in this vars.
 * `USER_SESSION` : Session string for Userbot.
 * `DATABASE_NAME`: Name of the database in MongoDB
 * `COMMAND_HANDLER`: List of handler bot command splitted by space. Ex: `. !` > so bot will respond with `.cmd` or `!cmd`

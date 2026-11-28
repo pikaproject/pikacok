@@ -36,6 +36,5 @@ lxml_html_clean
 fastapi
 uvicorn
 python-multipart
-yt-dlp[default]
 async_pymongo
 aiofiles

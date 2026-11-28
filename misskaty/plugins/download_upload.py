@@ -31,12 +31,11 @@ __HELP__ = """
 /download [url] - Download file from URL (Sudo Only)
 /download [reply_to_TG_File] - Download TG File
 /tgraph_up [reply_to_TG_File] - Download TG File
-/tiktokdl [link] - Download TikTok Video, try use ytdown command if error.
+/tiktokdl [link] - Unduh video TikTok.
 /fbdl [link] - Download Facebook Video.
 /instadl [link] - Download photo or video from instagram (Only first post).
 /twitterdl [link] - Dowload video from Twitter aka X.
 /anon [link] - Upload files to Anonfiles.
-/ytdown [YT-DLP Supported URL] - Downloading YT-DLP Supported Video and Audio.
 """
 
 

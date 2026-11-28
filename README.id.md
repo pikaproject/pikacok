@@ -57,7 +57,7 @@ Jika Anda ingin membantu saya memperbaiki beberapa kesalahan di bot saya, Anda d
 | ------------- | ------------- |
 | Basic Admin Feature |✔️|
 | AFK Feature |✔️|
-| Downloader FB, TikTok and YT-DLP Support  |✔️|
+| Downloader FB dan TikTok  |✔️|
 | MultiLanguage Support (Still Beta) |⚠️|
 | NightMode  |✔️|
 | ChatBot based on OpenAI, and Google Bard |✔️|
@@ -80,7 +80,6 @@ Jika Anda ingin membantu saya memperbaiki beberapa kesalahan di bot saya, Anda d
 * `LOG_CHANNEL` : Channel untuk mencatat aktivitas bot. Pastikan bot adalah admin di channel.
 
 ### Variabel Opsional
-* `YT_COOKIES` : Dapatkan cookies Youtube menggunakan https://chromewebstore.google.com/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc?pli=1 dan simpan isi file di github gist. Salin raw url dan isi di vars ini.
 * `USER_SESSION` : String session untuk Userbot.
 * `DATABASE_NAME`: Nama database di MongoDB
 * `COMMAND_HANDLER`: Daftar perintah handler bot dipisahkan dengan spasi. Contoh: `. !` > jadi bot akan merespon dengan `.cmd` atau `!cmd`

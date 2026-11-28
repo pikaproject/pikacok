@@ -43,7 +43,6 @@ basicConfig(
 getLogger("pyrogram").setLevel(ERROR)
 getLogger("openai").setLevel(ERROR)
 getLogger("httpx").setLevel(ERROR)
-getLogger("iytdl").setLevel(ERROR)
 
 MOD_LOAD = []
 MOD_NOLOAD = ["subscene_dl"]
