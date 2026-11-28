@@ -45,7 +45,7 @@ getLogger("openai").setLevel(ERROR)
 getLogger("httpx").setLevel(ERROR)
 
 MOD_LOAD = []
-MOD_NOLOAD = ["subscene_dl"]
+MOD_NOLOAD = ["subscene_dl", "ytdl_plugins"]
 HELPABLE = {}
 cleanmode = {}
 botStartTime = time.time()
