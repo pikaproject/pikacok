@@ -1,5 +1,5 @@
 emoji
-git+https://github.com/KurimuzonAkuma/pyrogram
+git+https://github.com/yasirarism/pyrofork@ecf469973e3cd0ef778085b505874ef486f5968c
 tgcrypto
 beanie
 pymongo
