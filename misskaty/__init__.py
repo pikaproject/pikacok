@@ -4,11 +4,15 @@
 # * Copyright ©YasirPedia All rights reserved
 import os
 import time
-from asyncio import get_event_loop
+from asyncio import get_event_loop, new_event_loop, set_event_loop
 from faulthandler import enable as faulthandler_enable
 from logging import ERROR, INFO, StreamHandler, basicConfig, getLogger, handlers
 
 import uvloop
+
+uvloop.install()
+set_event_loop(new_event_loop())
+
 from apscheduler.jobstores.mongodb import MongoDBJobStore
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from async_pymongo import AsyncClient
@@ -48,7 +52,6 @@ cleanmode = {}
 botStartTime = time.time()
 misskaty_version = "v2.14"
 
-uvloop.install()
 faulthandler_enable()
 from misskaty.core import misskaty_patch
 
